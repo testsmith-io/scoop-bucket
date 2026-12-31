@@ -1,12 +1,12 @@
 {
-    "version": "0.9.35",
+    "version": "0.9.36",
     "description": "Local-first API testing tool to inspect, test and mock APIs.",
     "homepage": "https://github.com/testsmith-io/api-spector",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/testsmith-io/api-spector/releases/download/0.9.35/API-Spector-0.9.35-x64.zip",
-            "hash": "c43631eb69e0926e59b1eda326301873b6b860e568187f6a9e0d1e80256d2257"
+            "url": "https://github.com/testsmith-io/api-spector/releases/download/0.9.36/API-Spector-0.9.36-x64.zip",
+            "hash": "a7391ad2a4570406baa5fcdf8d4e365f804fa1227ca410abce7081c7da857504"
         }
     },
     "bin": "API Spector.exe",
